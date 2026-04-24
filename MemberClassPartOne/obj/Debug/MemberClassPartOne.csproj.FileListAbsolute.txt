@@ -1,0 +1,7 @@
+C:\C# NAUFAL\MemberClassPartOne\MemberClassPartOne\obj\Debug\MemberClassPartOne.csproj.AssemblyReference.cache
+C:\C# NAUFAL\MemberClassPartOne\MemberClassPartOne\obj\Debug\MemberClassPartOne.csproj.CoreCompileInputs.cache
+C:\C# NAUFAL\MemberClassPartOne\MemberClassPartOne\bin\Debug\MemberClassPartOne.exe.config
+C:\C# NAUFAL\MemberClassPartOne\MemberClassPartOne\bin\Debug\MemberClassPartOne.exe
+C:\C# NAUFAL\MemberClassPartOne\MemberClassPartOne\bin\Debug\MemberClassPartOne.pdb
+C:\C# NAUFAL\MemberClassPartOne\MemberClassPartOne\obj\Debug\MemberClassPartOne.exe
+C:\C# NAUFAL\MemberClassPartOne\MemberClassPartOne\obj\Debug\MemberClassPartOne.pdb
